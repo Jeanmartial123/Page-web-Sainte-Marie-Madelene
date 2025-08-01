@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Journal & Informations - Paroisse Sainte Marie-Madeleine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --main-color: #411010;
+      --accent-color: #FFD700;
+      --font: 'Segoe UI', sans-serif;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background-image: url('images/d7.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    main {
+      flex: 1;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 40px 20px;
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      position: relative;
+    }
+
+    h2 {
+      font-size: 45px;
+      text-align: center;
+      margin-bottom: 25px;
+      color: var(--main-color);
+    }
+
+    h3 {
+      color: var(--main-color);
+      margin-top: 30px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.7;
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: var(--main-color);
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      font-size: 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .back-button:hover {
+      background-color: #5e1a1a;
+    }
+
+    /* Optionnel : style pour articles/journal */
+    article {
+      margin-bottom: 40px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="index.html" class="back-button">← Retour à l'accueil</a>
+    <h2>Journal et Informations</h2>
+
+    <article>
+      <h3>Nouvelle Messe dominicale</h3>
+      <p>La paroisse Sainte Marie-Madeleine informe ses fidèles qu’à partir du dimanche prochain, une nouvelle messe dominicale sera célébrée à 9h00 pour mieux accueillir la communauté.</p>
+    </article>
+
+    <article>
+      <h3>Collecte pour les œuvres sociales</h3>
+      <p>Une collecte spéciale est organisée du 1er au 15 septembre afin de soutenir les œuvres sociales de la paroisse. Votre générosité est précieuse pour venir en aide aux familles dans le besoin.</p>
+    </article>
+
+    <article>
+      <h3>Conférences catéchétiques</h3>
+      <p>Des sessions de catéchèse sont programmées tous les samedis à 16h00 au centre paroissial. Tous les jeunes et adultes intéressés sont invités à participer pour approfondir leur foi.</p>
+    </article>
+
+    <article>
+      <h3>Appel aux bénévoles</h3>
+      <p>La paroisse recherche des bénévoles motivés pour aider lors des prochaines festivités. Merci de vous inscrire auprès du secrétariat ou par email.</p>
+    </article>
+
+  </main>
+</body>
+</html>

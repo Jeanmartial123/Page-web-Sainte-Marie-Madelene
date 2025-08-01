@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Activités - Paroisse Sainte Marie-Madeleine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --main-color: #411010;
+      --accent-color: #FFD700;
+      --font: 'Segoe UI', sans-serif;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background-image: url('images/d7.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    main {
+      flex: 1;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 40px 20px;
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      position: relative;
+    }
+
+    h2 {
+      font-size: 45px;
+      text-align: center;
+      margin-bottom: 25px;
+      color: var(--main-color);
+    }
+
+    h3 {
+      color: var(--main-color);
+      margin-top: 30px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.7;
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: var(--main-color);
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      font-size: 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .back-button:hover {
+      background-color: #5e1a1a;
+    }
+
+    article {
+      margin-bottom: 40px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="index.html" class="back-button">← Retour à l'accueil</a>
+    <h2>Activités de la Paroisse</h2>
+
+    <article>
+      <h3>Groupes de prière</h3>
+      <p>Les groupes de prière se réunissent chaque mercredi à 18h00 pour prier ensemble et renforcer la foi des membres de la paroisse.</p>
+    </article>
+
+    <article>
+      <h3>Chorale paroissiale</h3>
+      <p>La chorale répète tous les samedis matin. Elle anime les messes dominicales avec des chants traditionnels et modernes.</p>
+    </article>
+
+    <article>
+      <h3>Mouvements de jeunes</h3>
+      <p>Plusieurs mouvements de jeunes sont actifs, proposant des rencontres, des activités sociales et des formations spirituelles tout au long de l’année.</p>
+    </article>
+
+    <article>
+      <h3>Œuvres sociales</h3>
+      <p>La paroisse organise des actions sociales régulières pour venir en aide aux personnes défavorisées de la communauté.</p>
+    </article>
+
+  </main>
+</body>
+</html>
